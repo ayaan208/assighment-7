@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1. Character type check (number, uppercase, lowercase)
+let char = prompt("1. Enter a character:");
+let code = char.charCodeAt(0);
+
+if (code >= 65 && code <= 90) {
+    alert("Uppercase letter");
+} else if (code >= 97 && code <= 122) {
+    alert("Lowercase letter");
+} else if (code >= 48 && code <= 57) {
+    alert("Number");
+} else {
+    alert("Other character");
+}
+
+// 2. Larger of two integers or equal
+let num1 = parseInt(prompt("2. Enter first integer:"));
+let num2 = parseInt(prompt("Enter second integer:"));
+
+if (num1 > num2) {
+    alert(num1 + " is larger");
+} else if (num2 > num1) {
+    alert(num2 + " is larger");
+} else {
+    alert("Both numbers are equal");
+}
+
+// 3. Positive, negative, or zero
+let number = parseFloat(prompt("3. Enter a number:"));
+
+if (number > 0) {
+    alert("Positive number");
+} else if (number < 0) {
+    alert("Negative number");
+} else {
+    alert("Zero");
+}
+
+// 4. Check if vowel
+let letter = prompt("4. Enter a single character:").toLowerCase();
+
+if (letter.length === 1 && "aeiou".includes(letter)) {
+    alert("True - It's a vowel");
+} else {
+    alert("False - Not a vowel");
+}
+
+// 5. Password validation
+let correctPassword = "12345";
+let userPassword = prompt("5. Enter your password:");
+
+if (!userPassword) {
+    alert("Please enter your password");
+} else if (userPassword === correctPassword) {
+    alert("Correct! The password you entered matches the original password");
+} else {
+    alert("Incorrect password");
+}
+
+// 6. Fixed greeting based on hour
+let greeting;
+let hour = 13;
+
+if (hour < 18) {
+    greeting = "Good day";
+} else {
+    greeting = "Good evening";
+}
+alert("6. " + greeting);
+
+// 7. Greeting based on time (24-hour format)
+let time = parseInt(prompt("7. Enter time in 24-hour format (e.g. 1900 for 7 PM):"));
+
+if (time >= 0 && time < 1200) {
+    alert("Good morning");
+} else if (time >= 1200 && time < 1700) {
+    alert("Good afternoon");
+} else if (time >= 1700 && time < 2100) {
+    alert("Good evening");
+} else if (time >= 2100 && time <= 2359) {
+    alert("Good night");
+} else {
+    alert("Invalid time format");
+}
+
+    </script>
+</body>
+</html>
